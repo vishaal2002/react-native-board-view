@@ -877,6 +877,13 @@ What has run, and what has not:
 
 **Out of scope:** creating, editing, deleting, fetching or storing items. Rank rebalancing on the client. Sub-columns, items in more than one cell, and any action that edits items itself. Reanimated 3, the old architecture, and web. What comes next is in the [roadmap](https://github.com/vishaal2002/react-native-board-view/blob/main/docs/roadmap.md).
 
+## Support
+
+The package is free and MIT licensed. If it saved you from building a board, a coffee or a sponsorship keeps the fixes and device testing going.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFCB2E?style=for-the-badge&logo=buymeacoffee&logoColor=2B1B05)](https://buymeacoffee.com/vishaalkarthik)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-17181C?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/vishaal2002)
+
 ## Try the demo
 
 `apps/example` (Expo) and `apps/bare` (React Native CLI) run the same demo, with a screen per layout, rule and stress test. The captures above come from its Showcase, Live data, Optimistic moves, Rules and Swimlanes screens. Setup is in [CONTRIBUTING.md](https://github.com/vishaal2002/react-native-board-view/blob/main/CONTRIBUTING.md).
